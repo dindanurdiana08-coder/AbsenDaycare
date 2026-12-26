@@ -1,5 +1,5 @@
 // TEMPEL URL Web App Google Apps Script di sini (berakhiran /exec)
-const API_URL = '';
+const API_URL = 'https://script.google.com/macros/s/AKfycbzOVyC_sumf8XeOKosvfEiDXGkllOBFlZ4cGFzSGZHLx4w05CUK1PTnBty0fQ5qpJzr/exec';
 
 const ANAK = [
   { nama: 'Nevandra', ibu: 'Ibu Dessy', unit: 'Unit Keuangan' },
