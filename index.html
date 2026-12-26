@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Absen Daycare | Staff</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><strong>Absen Daycare</strong><small>Khusus staff</small></div>
+  <button id="menuBtn" type="button" aria-expanded="false">Menu ▾</button>
+  <nav id="menu" hidden>
+    <a href="#absen">Absen Harian</a><a href="#harian">Rekap Harian</a><a href="#bulanan">Rekap Bulanan</a>
+  </nav>
+</header>
+<main>
+  <div id="info" role="status" hidden></div>
+
+  <section id="absen">
+    <h2>Absen Harian</h2>
+    <form id="form">
+      <label>Tanggal<input type="date" id="tanggal" required></label>
+      <div id="kotak"></div>
+    </form>
+  </section>
+
+  <section id="harian">
+    <h2>Rekap Harian</h2>
+    <button type="button" id="muat" class="ghost">Muat ulang data</button>
+    <div id="daftar"></div>
+  </section>
+
+  <section id="bulanan">
+    <h2>Rekap Bulanan</h2>
+    <label>Pilih Bulan<input type="month" id="bulan"></label>
+    <div id="rekap"></div>
+  </section>
+</main>
+<button id="top" type="button" aria-label="Kembali ke atas" hidden>↑</button>
+<div class="savebar"><button id="simpan" type="submit" form="form">Simpan Absen</button></div>
+<div id="toast" role="alert"></div>
+<script src="script.js"></script>
+</body>
+</html>
